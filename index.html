@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>La chaussetterie</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <img id="site-logo" src="images/logo.png" alt="La chaussetterie — logo" />
+    
+    <nav id="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="products.html">Produits</a></li>
+        <li><a href="nouveautes.html">Nouveautés</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <form id="search-form" role="search" aria-label="Recherche">
+      <label for="search" class="sr-only">Rechercher</label>
+      <input id="search" name="q" type="search" placeholder="Rechercher..." />
+      <button type="submit" aria-label="Lancer la recherche">🔍</button>
+    </form>
+
+    <div class="account-cart-wrapper">
+      <a id="cart-link" href="cart.html" aria-label="Panier">
+        Panier <span class="cart-badge" aria-hidden="true">0</span>
+      </a>
+      <a id="account-link" href="profile.html" aria-label="Mon compte">Mon compte</a>
+    </div>
+  </header>
+
+  <main id="content" aria-live="polite" style="padding:28px;max-width:1100px;margin:0 auto;">
+    <h1>Bienvenue à La chaussetterie</h1>
+    <p>Choisis une catégorie ci‑dessous :</p>
+    <!-- contenu d'accueil simple -->
+  </main>
+
+  <script src="js/nav.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>
